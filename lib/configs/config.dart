@@ -1,0 +1,3 @@
+class Config {
+  static String uri = "http://localhost:8080/api/produtos";
+}

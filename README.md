@@ -1,3 +1,3 @@
 # crud_produto_front
 
-A new Flutter project.
+Aplicativo em Flutter que consome de uma API Java com conexão a banco de dados MySQL.
